@@ -1,3 +1,4 @@
+***
 
 **TRIVIAL VIOLETOS**
 
@@ -19,7 +20,7 @@
 
 
 * **Funciones varias del programa : **
-> 1. La función **menú**
+> 1. La función **menú** nos proporciona la posibilidad de elegir entre acceder a : reglas del juego , el inicio de la partida y el regreso al menú principal.
 
 
 
