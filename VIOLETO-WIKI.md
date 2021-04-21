@@ -19,7 +19,7 @@
 >  Ejercitar la mente de toda persona dispuesta a dejarse llevar por la competición cognitiva.
 
 
-* **Funciones varias del programa : **
+* **Funciones varias del programa :**
 > 1.Diagrama de flujo general.
 >   El diagrama de flujo que os mostramos a continuación  representa el funcionamiento general del programa -Trivial-Violetos-.
 >   
