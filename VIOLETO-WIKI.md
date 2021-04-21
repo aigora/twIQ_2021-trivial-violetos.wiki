@@ -20,7 +20,14 @@
 
 
 * **Funciones varias del programa : **
-> 1. La función **menú** nos proporciona la posibilidad de elegir entre acceder a : reglas del juego , el inicio de la partida y el regreso al menú principal.
+> 1.Diagrama de flujo general.
+>   El diagrama de flujo que os mostramos a continuación  representa el funcionamiento general del programa -Trivial-Violetos-.
+>   
+> 2.**Menú**.
+>   Nos proporciona 3 posibilidades:
+>   -Reglas del juego-R: muestra las distintas reglas para seguir el juego correctamente.
+>   -Inicio de la partida-I.
+>   -Salir del juego-S: se cierra el juego con un "Hasta pronto" y con ello el regreso al menú principal.
 
 
 
