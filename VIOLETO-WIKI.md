@@ -4,7 +4,7 @@
 
 ***
 
-* Un programa que forma un juego virtual de _trivial_ para diversos jugadores con preguntas de actualidad y cultura general, que harán pasar un buen rato a los jugadores . Estos deberán ejercer su participación por turnos en orden y en un mismo ordenador tratando de asemejar el videojuego a un juego de mesa lo más realista posible . Además , contarán con distintas categorías de preguntas cuyos "violetos" deberán obtenerse hasta reunirlos todos , ganando así el juego.
+* Un programa que forma un juego virtual de _trivial_ (formado por 3 estudiantes) para ponerte a prueba con preguntas de actualidad y cultura general, que te harán pasar un buen rato . Además , contarás con diversas categorías de preguntas que deberás de acertar para obtener los "violetos"  hasta reunirlos todos, obteniendo así un análisis general de inteligencia que te diga en qué categoría serías un prodigio.
 
 ***
 
