@@ -19,16 +19,18 @@
 >  Ejercitar la mente de toda persona dispuesta a dejarse llevar por la competición cognitiva.
 
 
-* **Funciones varias del programa :**
-> 1.Diagrama de flujo general.
->   El diagrama de flujo que os mostramos a continuación  representa el funcionamiento general del programa -Trivial-Violetos-.
->![](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/DiagramaBuenoGITHUB.png)
->   
-> 2.**Menú**.
->   Nos proporciona 3 posibilidades:
->   -Reglas del juego-R: muestra las distintas reglas para seguir el juego correctamente.
->   -Inicio de la partida-I.
->   -Salir del juego-S: se cierra el juego con un "Hasta pronto" y con ello el regreso al menú principal.
+* **Funciones varias del programa :** 
+ 1. **Diagrama de flujo general:**
+    El diagrama de flujo que os mostramos a continuación  representa el funcionamiento general del programa -Trivial-Violetos-.
+  >![](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/DiagramaBuenoGITHUB.png)
+ 2. **Menú**.
+     Nos proporciona 3 posibilidades:
 
+ 1. * > -_**Reglas del juego-R:**_ muestra las distintas reglas para seguir el juego correctamente.
+ 1. * > -_**Inicio de la partida-I:**_ inicializa la partida.
+ 1. * > -_**Salir del juego-S:**_ se cierra el juego con un "Hasta pronto" y con ello el regreso al menú principal.
+
+
+***
 
 
