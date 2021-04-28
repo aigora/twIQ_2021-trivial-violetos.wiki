@@ -26,9 +26,9 @@
  2. **Menú**.
      Nos proporciona 3 posibilidades:
 
- 1. * > -_**Reglas del juego-R:**_ muestra las distintas reglas para seguir el juego correctamente.
- 1. * > -_**Inicio de la partida-I:**_ inicializa la partida.
- 1. * > -_**Salir del juego-S:**_ se cierra el juego con un "Hasta pronto" y con ello el regreso al menú principal.
+ * 1 > -_**Reglas del juego-R:**_ muestra las distintas reglas para seguir el juego correctamente.
+ * 2 > -_**Inicio de la partida-I:**_ inicializa la partida.
+ * 3 > -_**Salir del juego-S:**_ se cierra el juego con un "Hasta pronto" y con ello el regreso al menú principal.
 
 
 ***
