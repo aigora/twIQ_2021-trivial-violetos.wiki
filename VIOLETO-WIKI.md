@@ -32,5 +32,24 @@
 
 
 ***
+La función "menú" da la bienvenida al usuario y muestra por pantalla las diversas opciones, lo que permite al jugador escoger una de estas para continuar en el juego.
 
+>![imagen1](https://raw.githubusercontent.com/aigora/twIQ_2021-trivial-violetos/master/wiki_images/Imagen1.png)
 
+Si el usuario escoge la opción de reglas:
+
+>![imagen3](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/Imagen3.png?raw=true)
+
+Si por lo contrario decide salir del programa:
+
+>![imagen4](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/Imagen4.png?raw=true)
+
+3. **Inicio de partida**.
+ >Una vez el jugador escoja la opción de iniciar la partida, tendrá que introducir su nombre de usuario.
+  Por consiguiente aparecerán por pantalla las 4 categorías posibles, y ha de elegir una de ellas para comenzar la partida:
+ * ---> -_**Ciencias.**_
+ * ---> -_**Deportes.**_ 
+ * ---> -_**Entretenimiento.**_ 
+ * ---> -_**Geografía e Historia.**_
+
+>![imgen2](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/Imagen2.png?raw=true)
