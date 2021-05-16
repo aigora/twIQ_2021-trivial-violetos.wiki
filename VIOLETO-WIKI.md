@@ -64,6 +64,9 @@ Si por lo contrario decide salir del programa:
 
   >-_**Deportes**_ Preguntas relacionadas con la actividad o ejercicio físico, sujeto a determinadas normas, en que se hace prueba, con o sin 
        competición, de habilidad, destreza o fuerza  física.
+
+>![deportes](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/deportes.PNG?raw=true)
+
   >-_**Entretenimiento**_ Campo de preguntas que relaciona tanto el arte, como la moda y también por sí la actualidad.
   >-_**Geografía e Historia**_ Ciencia que estudia y describe la superficie de la Tierra en su aspecto físico, actual y natural, o como lugar habitado 
        por la humanidad, y la historia de nuestra humanidad.
