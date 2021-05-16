@@ -60,21 +60,21 @@ Si por lo contrario decide salir del programa:
   Se deberán de ir respondiendo una a una hasta llegar al final donde mostrará por pantalla el total de preguntas acertadas y por tanto los VIOLETOS 
   conseguidos al finalizar cada una de las categorías.
 
-  *-_**Ciencias.**_ Conjunto de conocimientos relacionados con las matemáticas, la física, la química, la biología y la geología y otras materias que 
+  * -_**Ciencias.**_ Conjunto de conocimientos relacionados con las matemáticas, la física, la química, la biología y la geología y otras materias que 
        obedecen a leyes matemáticas y físicas.
 
 >![ciencias](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/ciencias.PNG?raw=true)
 
-  *-_**Deportes.**_ Preguntas relacionadas con la actividad o ejercicio físico, sujeto a determinadas normas, en que se hace prueba, con o sin 
+  * -_**Deportes.**_ Preguntas relacionadas con la actividad o ejercicio físico, sujeto a determinadas normas, en que se hace prueba, con o sin 
        competición, de habilidad, destreza o fuerza  física.
 
 >![deportes](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/deportes.PNG?raw=true)
 
-  *-_**Entretenimiento.**_ Campo de preguntas que relaciona tanto el arte, como la moda y también por sí la actualidad.
+  * -_**Entretenimiento.**_ Campo de preguntas que relaciona tanto el arte, como la moda y también por sí la actualidad.
 
 >![entretenimiento](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/entretenimiento.PNG?raw=true)
 
-  *-_**Geografía e Historia.**_ Ciencia que estudia y describe la superficie de la Tierra en su aspecto físico, actual y natural, o como lugar habitado 
+  * -_**Geografía e Historia.**_ Ciencia que estudia y describe la superficie de la Tierra en su aspecto físico, actual y natural, o como lugar habitado 
        por la humanidad, y la historia de nuestra humanidad.
 
     
