@@ -20,10 +20,11 @@
 
 
 * **Funciones varias del programa :** 
- 1. **Diagrama de flujo general:**
+ 1. **DIAGRAMA DE FLUJO GENERAL**.
     El diagrama de flujo que os mostramos a continuación  representa el funcionamiento general del programa -Trivial-Violetos-.
   >![](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/DiagramaBuenoGITHUB.png)
- 2. **Menú**.
+
+ 2. **MENÚ**.
      Nos proporciona 3 posibilidades:
 
  * 1 > -_**Reglas del juego-R:**_ muestra las distintas reglas para seguir el juego correctamente.
@@ -44,7 +45,7 @@ Si por lo contrario decide salir del programa:
 
 >![imagen4](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/imagen4.PNG?raw=true)
 
-3. **Inicio de partida**.
+3. **INICIO DE PARTIDA**.
  >Una vez el jugador escoja la opción de iniciar la partida, tendrá que introducir su nombre de usuario.
   Por consiguiente aparecerán por pantalla las 4 categorías posibles, y ha de elegir una de ellas para comenzar la partida:
  * ---> -_**Ciencias.**_
@@ -53,3 +54,15 @@ Si por lo contrario decide salir del programa:
  * ---> -_**Geografía e Historia.**_
 
 >![imgen2](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/Imagen2.png?raw=true)
+
+4. **CATEGORÍAS**.
+ >Trivial Violetos consta de 4  categorías:
+  **Ciencias**. Conjunto de conocimientos relacionados con las matemáticas, la física, la química, la biología y la geología y otras materias que 
+    obedecen a leyes matemáticas y físicas.
+  **Deportes**. Preguntas relacionadas con la actividad o ejercicio físico, sujeto a determinadas normas, en que se hace prueba, con o sin competición, 
+    de habilidad, destreza o fuerza. 
+  **Entretenimiento**. Campo de preguntas que relaciona tanto el arte, como la moda y también por sí la actualidad.
+  **Geografía e Historia**. Ciencia que estudia y describe la superficie de la Tierra en su aspecto físico, actual y natural, o como lugar habitado por 
+    la humanidad, y la historia de nuestra humanidad.
+
+    física.
