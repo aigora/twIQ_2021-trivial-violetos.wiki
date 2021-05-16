@@ -42,7 +42,7 @@ Si el usuario escoge la opción de reglas:
 
 Si por lo contrario decide salir del programa:
 
->![imagen4](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/Imagen4.png?raw=true)
+>![adios](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/adios.PNG?raw=true)
 
 3. **Inicio de partida**.
  >Una vez el jugador escoja la opción de iniciar la partida, tendrá que introducir su nombre de usuario.
