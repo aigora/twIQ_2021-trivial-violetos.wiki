@@ -59,6 +59,9 @@ Si por lo contrario decide salir del programa:
  >Trivial Violetos consta de 4  categorías:
   >-_**Ciencias**_ Conjunto de conocimientos relacionados con las matemáticas, la física, la química, la biología y la geología y otras materias que 
        obedecen a leyes matemáticas y físicas.
+
+>![ciencias](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/ciencias.PNG?raw=true)
+
   >-_**Deportes**_ Preguntas relacionadas con la actividad o ejercicio físico, sujeto a determinadas normas, en que se hace prueba, con o sin 
        competición, de habilidad, destreza o fuerza  física.
   >-_**Entretenimiento**_ Campo de preguntas que relaciona tanto el arte, como la moda y también por sí la actualidad.
