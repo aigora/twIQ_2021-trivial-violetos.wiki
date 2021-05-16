@@ -58,11 +58,11 @@ Si por lo contrario decide salir del programa:
 4. **CATEGORÍAS**.
  >Trivial Violetos consta de 4  categorías:
   >-_**Ciencias**_ Conjunto de conocimientos relacionados con las matemáticas, la física, la química, la biología y la geología y otras materias que 
-   >    obedecen a leyes matemáticas y físicas.
+       obedecen a leyes matemáticas y físicas.
   >-_**Deportes**_ Preguntas relacionadas con la actividad o ejercicio físico, sujeto a determinadas normas, en que se hace prueba, con o sin 
-   >    competición, de habilidad, destreza o fuerza  física.
+       competición, de habilidad, destreza o fuerza  física.
   >-_**Entretenimiento**_ Campo de preguntas que relaciona tanto el arte, como la moda y también por sí la actualidad.
   >-_**Geografía e Historia**_ Ciencia que estudia y describe la superficie de la Tierra en su aspecto físico, actual y natural, o como lugar habitado 
-    >   por la humanidad, y la historia de nuestra humanidad.
+       por la humanidad, y la historia de nuestra humanidad.
 
     
