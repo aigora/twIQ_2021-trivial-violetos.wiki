@@ -78,3 +78,25 @@ Si por lo contrario decide salir del programa:
        por la humanidad, y la historia de nuestra humanidad.
 
     
+2. **COMPONENTES DEL PROGRAMA.C**.
+   > El código del programa este compuesto por numerosas librerías, estructuras, cadenas de texto, bucles, ficheros CSV, uso de la tabla ASCI, Uso de 
+     sonidos para aciertos, fondo de color en la consola y en las letras, movimiento del banner de bienvenida del juego.
+
+      * _**Librerías:**_
+
+          * stdlib.h: La más conocida y comúnmente utilizada, es una biblioteca estándar del lenguaje de programación en C, contiene declaraciones de 
+           funciones, las definiciones de macros, constantes y la definición de tipos usados por varias operaciones estándar de entrada y salida.
+
+          * stdlib.h: Es el archivo de cabecera de la biblioteca estándar de propósito general del lenguaje de programación C. Contiene los prototipos de 
+           funciones para gestión de memoria dinámica, ordenación, control de procesos y búsqueda.
+
+          * string.h: archivo de la biblioteca estándar del lenguaje de programación en C ,contiene muchas funciones de manejo común de cadenas de 
+           caracteres que trabajan con extensiones ASCII compatibles. Unas de las funciones utilizadas en el programa son: strlen(), strcpy()…
+
+          * windows.h: es un archivo de cabecera específico de Windows para la programación en lenguaje C/C++ que contiene las declaraciones de todas las 
+           funciones de la biblioteca Windows API, todas las macros utilizadas por los programadores de aplicaciones para Windows, y todas las 
+           estructuras de datos utilizadas en gran cantidad de funciones y subsistemas. Utilizada para la aparición del color en el fondo de la consola 
+           VIOLETA y para el color de texto en este caso BLANCO.
+
+          * unistd.h: librería que contiene funciones para el manejo de directorios y archivos.
+
