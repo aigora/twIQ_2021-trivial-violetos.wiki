@@ -118,12 +118,28 @@ Si por lo contrario decide salir del programa:
            que sirve para ejecutar subprocesos o comandos del sistema operativo. Para cambiar el color de consola y de texto se declara system (“color 
            nºnº”);  el primer número indica el color de fondo mientras que el segundo el color de texto, existe un número limitado de colores recogidos 
            en una tabla, en nuestro caso:
-           system (“color 57”); color de fondo:5 ---> MORADO, color de texto:7 ---> BLANCO.
+
+           **system (“color 57”)**; color de fondo:5 ---> MORADO, color de texto:7 ---> BLANCO.
 
       * _**Limpiar consola:**_
 
-           Acción realizada con la función system (), muy útil para deshacernos de lo anterior y que el usuario ya no vea por pantalla los datos 
-           anteriores y así no causar ninguna confusión. Se utiliza como: system (“cls”); cls es un parámetro que simboliza clear screen que significa 
-           limpiar pantalla. 
+           Acción realizada con la función **system ()**, muy útil para deshacernos de lo anterior y que el usuario ya no vea por pantalla los datos 
+           anteriores y así no causar ninguna confusión. Se utiliza como: **system (“cls”)**; cls es un parámetro que simboliza clear screen que 
+           significa limpiar pantalla. 
+
+      * _**Sonidos de acierto:**_
+
+           Programados con un \a en el printf de pregunta correcta: printf ("CORRECTA :) +1 VIOLETO \a\n"). Cada vez que el jugador acierte una 
+           pregunta de cualquier categoría sonará un “pitido” para que el usuario ser percate de acertar una pregunta.
+
+      * _**Uso de la tabla ASCII:**_
+
+           En el programa. C consta la utilización constante de la tabla ASCII, es cierto que hay caracteres que no están incluidos en el teclado por 
+           ello para escribir bien ciertas palabras como aquellas que contienen acentos hacemos referencia a esta. Por ejemplo:
+           La palabra categoría (tiene acento en la í), se escribiría sustituyendo la vocal con acento por %c (dentro de las “ “) ya que al ser una letra 
+           es un char, seguidamente del número que le corresponda en la tabla ASCII:
+
+           printf (“Las distintas categor%cas….\n”,**161**);
+
 
 
