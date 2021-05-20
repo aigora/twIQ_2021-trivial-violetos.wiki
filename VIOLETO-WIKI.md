@@ -77,8 +77,9 @@ Si por lo contrario decide salir del programa:
   * _**Geografía e Historia.**_ Ciencia que estudia y describe la superficie de la Tierra en su aspecto físico, actual y natural, o como lugar habitado 
        por la humanidad, y la historia de nuestra humanidad.
 
+
     
-2. **COMPONENTES DEL PROGRAMA.C**.
+5. **COMPONENTES DEL PROGRAMA.C**.
    > El código del programa esta compuesto por numerosas librerías, estructuras, cadenas de texto, bucles, ficheros CSV, uso de la tabla ASCI, uso de 
      sonidos para aciertos, limpiar consola, fondo de color en la consola y en las letras, movimiento del banner de bienvenida del juego.
 
