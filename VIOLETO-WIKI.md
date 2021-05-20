@@ -79,8 +79,8 @@ Si por lo contrario decide salir del programa:
 
     
 2. **COMPONENTES DEL PROGRAMA.C**.
-   > El código del programa esta compuesto por numerosas librerías, estructuras, cadenas de texto, bucles, ficheros CSV, uso de la tabla ASCI, Uso de 
-     sonidos para aciertos, fondo de color en la consola y en las letras, movimiento del banner de bienvenida del juego.
+   > El código del programa esta compuesto por numerosas librerías, estructuras, cadenas de texto, bucles, ficheros CSV, uso de la tabla ASCI, uso de 
+     sonidos para aciertos, limpiar consola, fondo de color en la consola y en las letras, movimiento del banner de bienvenida del juego.
 
       * _**Librerías:**_
 
