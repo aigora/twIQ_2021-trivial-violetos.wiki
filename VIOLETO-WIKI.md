@@ -100,3 +100,29 @@ Si por lo contrario decide salir del programa:
 
           * unistd.h: librería que contiene funciones para el manejo de directorios y archivos.
 
+      * _**Ficheros CSV:**_
+
+           Las siglas de un CSV vienen del inglés (comma-separated values) y significan valores separados por comas. Por ello un archivo CSV es un 
+           archivo de texto que almacena los datos en forma de columnas, separadas por coma y las filas se distinguen por saltos de línea, haciendo una 
+           tabla de filas y columnas.
+           Un archivo CSV suele Identificarse con el programa Excel, el cual se basa en cuadrículas que conforman un atabla en filas y columnas. Lo más 
+           común es leer archivos CSV desde Excel, ya que el programa identifica automáticamente los separadores y forma la tabla.
+           Sirven normalmente para manejar una gran cantidad de datos en formato tabla e importar o exportar información de bases de datos, con ello 
+           conseguimos representar la información de una manera más sencilla y concisa. Utilizados en las 4 categorías que componen este juego de 
+           preguntas.
+
+      * _**Color fondo de consola/texto:**_
+
+           System () es una función del lenguaje de programación C incluida en su biblioteca estándar, dentro de la cabecera <stdlib. h>. Es una función 
+           que sirve para ejecutar subprocesos o comandos del sistema operativo. Para cambiar el color de consola y de texto se declara system (“color 
+           nºnº”);  el primer número indica el color de fondo mientras que el segundo el color de texto, existe un número limitado de colores recogidos 
+           en una tabla, en nuestro caso:
+           system (“color 57”); color de fondo:5 ---> MORADO, color de texto:7 ---> BLANCO.
+
+      * _**Limpiar consola:**_
+
+           Acción realizada con la función system (), muy útil para deshacernos de lo anterior y que el usuario ya no vea por pantalla los datos 
+           anteriores y así no causar ninguna confusión. Se utiliza como: system (“cls”); cls es un parámetro que simboliza clear screen que significa 
+           limpiar pantalla. 
+
+
