@@ -21,6 +21,7 @@
 
 * **Funciones varias del programa :** 
  1. **DIAGRAMA DE FLUJO GENERAL**.
+
     El diagrama de flujo que os mostramos a continuación  representa el funcionamiento general del programa -Trivial-Violetos-.
   >![](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/DiagramaBuenoGITHUB.png)
 
