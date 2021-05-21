@@ -139,7 +139,15 @@ Si por lo contrario decide salir del programa:
            La palabra categoría (tiene acento en la í), se escribiría sustituyendo la vocal con acento por %c (dentro de las “ “) ya que al ser una letra 
            es un char, seguidamente del número que le corresponda en la tabla ASCII:
 
-           printf (“Las distintas categor%cas….\n”,**161**);
+           printf (“Las distintas categor%as….\n”,**161**);
+
+     * _**Banner de inicio:**_
+
+          Para ofrecer una mejor experiencia de juego , se añadió una función que muestra en pantalla un "banner" que se desplaza apareciendo de 
+          izquierda  a derecha hasta completar la línea, y a continuación comienza a eliminarse de nuevo desde el inicio de la línea hasta su 
+          terminación. Respecto a su programación , se realizó un bucle con la función "for" en el que se codificó un aumento y una disminución de 
+          caracteres de un extremo a otro y como sentencia se incorporó otra función llamada "usleep" que deja al programador controlar 
+          la velocidad de este proceso al crear la función.
 
 
 
