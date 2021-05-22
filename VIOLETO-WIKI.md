@@ -3,6 +3,8 @@
 **TRIVIAL VIOLETOS**
 
 ***
+>![](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/logo.png?raw=true)
+
 
 * Un programa que forma un juego virtual de _trivial_ (formado por 3 estudiantes) para ponerte a prueba con preguntas de actualidad y cultura general, que te harán pasar un buen rato . Además , contarás con diversas categorías de preguntas que deberás de acertar para obtener los "violetos"  hasta reunirlos todos, obteniendo así un análisis general de inteligencia que te diga en qué categoría serías un prodigio.
 
