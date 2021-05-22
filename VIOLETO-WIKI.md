@@ -25,16 +25,19 @@
     El diagrama de flujo que os mostramos a continuación  representa el funcionamiento general del programa -Trivial-Violetos-.
   >![](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/DiagramaBuenoGITHUB.png)
 
+***
+
  2. **MENÚ**.
-     Nos proporciona 3 posibilidades:
+  >La función `menú` da la bienvenida al usuario y muestra por pantalla las diversas opciones, lo que permite al jugador escoger una de estas para 
+   continuar en el juego.
 
  * 1 > -_**Reglas del juego-R:**_ muestra las distintas reglas para seguir el juego correctamente.
  * 2 > -_**Inicio de la partida-I:**_ inicializa la partida.
  * 3 > -_**Salir del juego-S:**_ se cierra el juego con un "Hasta pronto" y con ello el regreso al menú principal.
 
 
-***
-La función "menú" da la bienvenida al usuario y muestra por pantalla las diversas opciones, lo que permite al jugador escoger una de estas para continuar en el juego.
+
+     
 
 >![imagen1](https://raw.githubusercontent.com/aigora/twIQ_2021-trivial-violetos/master/wiki_images/Imagen1.png)
 
@@ -45,6 +48,8 @@ Si el usuario escoge la opción de reglas:
 Si por lo contrario decide salir del programa:
 
 >![imagen4](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/imagen4.PNG?raw=true)
+
+***
 
 3. **INICIO DE PARTIDA**.
  >Una vez el jugador escoja la opción de iniciar la partida, tendrá que introducir su nombre de usuario.
@@ -79,6 +84,7 @@ Si por lo contrario decide salir del programa:
        por la humanidad, y la historia de nuestra humanidad.
 
 
+***
     
 5. **COMPONENTES DEL PROGRAMA.C**.
    > El código del programa esta compuesto por numerosas librerías, estructuras, cadenas de texto, bucles, ficheros CSV, uso de la tabla ASCI, uso de 
@@ -93,7 +99,7 @@ Si por lo contrario decide salir del programa:
            funciones para gestión de memoria dinámica, ordenación, control de procesos y búsqueda.
 
           * string.h: archivo de la biblioteca estándar del lenguaje de programación en C ,contiene muchas funciones de manejo común de cadenas de 
-           caracteres que trabajan con extensiones ASCII compatibles. Unas de las funciones utilizadas en el programa son: strlen(), strcpy()…
+           caracteres que trabajan con extensiones ASCII compatibles. Unas de las funciones utilizadas en el programa son: `strlen()`, `strcpy()`…
 
           * windows.h: es un archivo de cabecera específico de Windows para la programación en lenguaje C/C++ que contiene las declaraciones de todas las 
            funciones de la biblioteca Windows API, todas las macros utilizadas por los programadores de aplicaciones para Windows, y todas las 
@@ -104,7 +110,7 @@ Si por lo contrario decide salir del programa:
 
       * _**Ficheros CSV:**_
 
-           Las siglas de un CSV vienen del inglés (comma-separated values) y significan valores separados por comas. Por ello un archivo CSV es un 
+           Las siglas de un `CSV` vienen del inglés (comma-separated values) y significan valores separados por comas. Por ello un archivo CSV es un 
            archivo de texto que almacena los datos en forma de columnas, separadas por coma y las filas se distinguen por saltos de línea, haciendo una 
            tabla de filas y columnas.
            Un archivo CSV suele Identificarse con el programa Excel, el cual se basa en cuadrículas que conforman un atabla en filas y columnas. Lo más 
@@ -115,39 +121,47 @@ Si por lo contrario decide salir del programa:
 
       * _**Color fondo de consola/texto:**_
 
-           System () es una función del lenguaje de programación C incluida en su biblioteca estándar, dentro de la cabecera <stdlib. h>. Es una función 
-           que sirve para ejecutar subprocesos o comandos del sistema operativo. Para cambiar el color de consola y de texto se declara system (“color 
-           nºnº”);  el primer número indica el color de fondo mientras que el segundo el color de texto, existe un número limitado de colores recogidos 
-           en una tabla, en nuestro caso:
+           `System ()` es una función del lenguaje de programación C incluida en su biblioteca estándar, dentro de la cabecera `<stdlib. h>`. Es una 
+           función que sirve para ejecutar subprocesos o comandos del sistema operativo. Para cambiar el color de consola y de texto se declara system 
+           (“color nºnº”);  el primer número indica el color de fondo mientras que el segundo el color de texto, existe un número limitado de colores 
+           recogidos en una tabla, en nuestro caso:
 
-           **system (“color 57”)**; color de fondo:5 ---> MORADO, color de texto:7 ---> BLANCO.
+           ```C
+           system (“color 57”); color de fondo:5 ---> MORADO, color de texto:7 ---> BLANCO.
+           ```
 
       * _**Limpiar consola:**_
 
-           Acción realizada con la función **system ()**, muy útil para deshacernos de lo anterior y que el usuario ya no vea por pantalla los datos 
-           anteriores y así no causar ninguna confusión. Se utiliza como: **system (“cls”)**; cls es un parámetro que simboliza clear screen que 
+           Acción realizada con la función `system ()`, muy útil para deshacernos de lo anterior y que el usuario ya no vea por pantalla los datos 
+           anteriores y así no causar ninguna confusión. Se utiliza como: `system (“cls”)`; cls es un parámetro que simboliza clear screen que 
            significa limpiar pantalla. 
 
       * _**Sonidos de acierto:**_
 
-           Programados con un \a en el printf de pregunta correcta: printf ("CORRECTA :) +1 VIOLETO \a\n"). Cada vez que el jugador acierte una 
-           pregunta de cualquier categoría sonará un “pitido” para que el usuario ser percate de acertar una pregunta.
+           Programados con un `\a` en el printf de pregunta correcta. Cada vez que el jugador acierte una pregunta de cualquier categoría sonará un 
+           “pitido” para que el usuario ser percate de acertar una pregunta.
+
+           ```C
+           printf ("CORRECTA :) +1 VIOLETO \a\n").
+           ```
 
       * _**Uso de la tabla ASCII:**_
 
            En el programa. C consta la utilización constante de la tabla ASCII, es cierto que hay caracteres que no están incluidos en el teclado por 
            ello para escribir bien ciertas palabras como aquellas que contienen acentos hacemos referencia a esta. Por ejemplo:
-           La palabra categoría (tiene acento en la í), se escribiría sustituyendo la vocal con acento por %c (dentro de las “ “) ya que al ser una letra 
+           La palabra categoría (tiene acento en la í), se escribiría sustituyendo la vocal con acento por `%c` (dentro de las “ “) ya que al ser una letra 
            es un char, seguidamente del número que le corresponda en la tabla ASCII:
 
-           printf (“Las distintas categor%as….\n”,**161**);
-
+           ```C
+           printf (“Las distintas categor%as….\n”,161);
+           ```
+           
      * _**Banner de inicio:**_
 
-          Para ofrecer una mejor experiencia de juego , se añadió una función que muestra en pantalla un "banner" que se desplaza apareciendo de 
+          Para ofrecer una mejor experiencia de juego , se añadió una función que muestra en pantalla un `banner` que se desplaza apareciendo de 
           izquierda  a derecha hasta completar la línea, y a continuación comienza a eliminarse de nuevo desde el inicio de la línea hasta su 
           terminación. Respecto a su programación , se realizó un bucle con la función "for" en el que se codificó un aumento y una disminución de 
-          caracteres de un extremo a otro y como sentencia se incorporó otra función llamada "usleep" que deja al programador controlar 
+          caracteres de un extremo a otro y como sentencia se incorporó otra función llamada `usleep` que deja al programador controlar 
           la velocidad de este proceso al crear la función.
 
 
