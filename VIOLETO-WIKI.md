@@ -150,7 +150,7 @@ Si por lo contrario decide salir del programa:
            “pitido” para que el usuario ser percate de acertar una pregunta.
 
            ```C
-           printf ("CORRECTA :) +1 VIOLETO \a\n").
+           printf ("CORRECTA :) +1 VIOLETO \a\n");
            ```
 
       * _**Uso de la tabla ASCII:**_
