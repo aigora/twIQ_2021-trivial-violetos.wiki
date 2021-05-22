@@ -71,7 +71,7 @@ Si por lo contrario decide salir del programa:
 
 4. **CATEGORÍAS**.
  >Trivial Violetos consta de 4  categorías, en dichas hay un total de 15 preguntas con 4 opciones de respuesta a elegir por el usuario.
-  Se deberán de ir respondiendo una a una hasta llegar al final donde mostrará por pantalla el total de preguntas acertadas y por tanto los VIOLETOS 
+  Se deberán de ir respondiendo una a una hasta llegar al final donde mostrará por pantalla el total de preguntas acertadas y por tanto los `VIOLETOS` 
   conseguidos al finalizar cada una de las categorías.
 
   * _**Ciencias.**_ Conjunto de conocimientos relacionados con las matemáticas, la física, la química, la biología y la geología y otras materias que 
