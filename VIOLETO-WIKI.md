@@ -19,10 +19,18 @@
 >  Ejercitar la mente de toda persona dispuesta a dejarse llevar por la competición cognitiva.
 
 
-* **Funciones varias del programa :** 
+***
+
+**FUNCIONES VARIAS DEL PROGRAMA**
+
+***
+
  1. **DIAGRAMA DE FLUJO GENERAL**.
 
-    El diagrama de flujo que os mostramos a continuación  representa el funcionamiento general del programa -Trivial-Violetos-.
+      El diagrama de flujo que adjuntamos a continuación  representa el funcionamiento general y las diversas opciones que componen el programa `- 
+      Trivial-Violetos-`.
+
+
   >![](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/DiagramaBuenoGITHUB.png)
 
 ***
