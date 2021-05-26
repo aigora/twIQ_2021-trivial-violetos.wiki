@@ -180,4 +180,5 @@ Si por lo contrario decide salir del programa:
           la velocidad de este proceso al crear la función.
 
 
-
+          >![banner](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/banner.PNG?raw=true)
+         
