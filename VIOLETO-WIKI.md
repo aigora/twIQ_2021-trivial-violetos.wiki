@@ -127,7 +127,9 @@ Si por lo contrario decide salir del programa:
            común es leer archivos CSV desde Excel, ya que el programa identifica automáticamente los separadores y forma la tabla.
            Sirven normalmente para manejar una gran cantidad de datos en formato tabla e importar o exportar información de bases de datos, con ello 
            conseguimos representar la información de una manera más sencilla y concisa. Utilizados en las 4 categorías que componen este juego de 
-           preguntas. A continuación se adjunta la imagen del fichero de entretenimiento como ejemplo del uso que le hemos querido dar en la realización 
+           preguntas. 
+
+           A continuación se adjunta la imagen del fichero de entretenimiento como ejemplo del uso que le hemos querido dar en la realización 
            del programa, siendo esta de gran ayuda para leer el fichero de una forma más sencilla y consecutiva.
 
            >![fichero](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/fichero.PNG?raw=true)
