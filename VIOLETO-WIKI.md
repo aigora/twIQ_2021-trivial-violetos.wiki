@@ -62,7 +62,8 @@ Si por lo contrario decide salir del programa:
 ***
 
 3. **INICIO DE PARTIDA**.
- >Una vez el jugador escoja la opción de iniciar la partida, tendrá que introducir su nombre de usuario.
+ >Una vez el jugador escoja la opción de iniciar la partida, tendrá que escoger entre 2 opciones; 1-Registrarse o 2-Iniciar sesión, una vez realizada una 
+  de estas opciones ha de introducir su nombre de usuario.
   Por consiguiente aparecerán por pantalla las 4 categorías posibles, y ha de elegir una de ellas para comenzar la partida:
  * ---> -_**Ciencias.**_
  * ---> -_**Deportes.**_ 
