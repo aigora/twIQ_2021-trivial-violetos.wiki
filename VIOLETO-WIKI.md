@@ -100,7 +100,7 @@ Si por lo contrario decide salir del programa:
 4. **PUNTUACIÓN**.
  >Una vez el jugador ha terminado de responder las 15 preguntas que cualquier categoría, le saldrá a continuación su puntuación correspondiente por 
   cada pregunta acertada y por ello los VIOLETOS que ha conseguido en dicha categoría. Por consiguiente, pregunta al usuario que desea hacer si salir 
-  del juego iniciar otra partida o leer las reglas.
+  del juego, iniciar otra partida o leer las reglas.
 
  >![puntuación](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/puntuaci%C3%B3n.PNG?raw=true)  
 
