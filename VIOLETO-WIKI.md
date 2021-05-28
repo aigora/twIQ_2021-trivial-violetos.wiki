@@ -70,7 +70,7 @@ Si por lo contrario decide salir del programa:
  * ---> -_**Entretenimiento.**_ 
  * ---> -_**Geografía e Historia.**_
 
->![imgen2](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/Imagen2.png?raw=true)
+>![imgen2](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/ini.PNG?raw=true)
 
 4. **CATEGORÍAS**.
  >Trivial Violetos consta de 4  categorías, en dichas hay un total de 15 preguntas con 4 opciones de respuesta a elegir por el usuario.
@@ -97,7 +97,17 @@ Si por lo contrario decide salir del programa:
 
 ***
     
-5. **COMPONENTES DEL PROGRAMA.C**.
+4. **PUNTUACIÓN**.
+ >Una vez el jugador ha terminado de responder las 15 preguntas que cualquier categoría, le saldrá a continuación su puntuación correspondiente por 
+  cada pregunta acertada y por ello los VIOLETOS que ha conseguido en dicha categoría. Por consiguiente, pregunta al usuario que desea hacer si salir 
+  del juego iniciar otra partida o leer las reglas.
+
+ >![puntuación](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/puntuaci%C3%B3n.PNG?raw=true)  
+
+
+***
+
+6. **COMPONENTES DEL PROGRAMA.C**.
    > El código del programa esta compuesto por numerosas librerías, estructuras, cadenas de texto, bucles, ficheros CSV, uso de la tabla ASCI, uso de 
      sonidos para aciertos, limpiar consola, fondo de color en la consola y en las letras, movimiento del banner de bienvenida del juego.
 
