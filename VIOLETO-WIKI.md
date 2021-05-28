@@ -135,6 +135,9 @@ Si por lo contrario decide salir del programa:
 
            >![fichero](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/fichero.PNG?raw=true)
 
+           También hemos usado un fichero denominado `datos.txt` para ir añadiendo información al fichero, en este caso usuarios.
+           `FILE * pfichero` 
+
       * _**Color fondo de consola/texto:**_
 
            `System ()` es una función del lenguaje de programación C incluida en su biblioteca estándar, dentro de la cabecera `<stdlib. h>`. Es una 
@@ -182,4 +185,12 @@ Si por lo contrario decide salir del programa:
 
 
           >![banner](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/banner.PNG?raw=true)
+
+     * _**Estructuras:**_
+
+          Hemos utilizado dos estructuras, una de ellas `struct Jugador` para los nombres y contraseñas de los usuarios que se registren/inicien 
+          sesión, y otra estructura `struct preguntas, typedef preguntas_t;` para las respuestas, preguntas y la correcta.
+
+
+          >![estruturas](https://github.com/aigora/twIQ_2021-trivial-violetos/blob/master/wiki_images/estructuras.PNG?raw=true)
          
